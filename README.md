@@ -6,6 +6,18 @@ Sweep a hand through a sunlit lagoon. Turn the light down and watch the floating
 
 ![Daylight on the lagoon, with floating spheres and their seabed shadows](media/lagoon-day.webp)
 
+## Cinematic Skills
+
+Six free, reusable Agent Skills were extracted from Glasswater: interactive oceans, underwater caustics, refracted shadows, underwater lighting, floating-object physics and procedural day/night. Install them from your AI coding project:
+
+```sh
+npx skills add edmondyip/cinematic-skills
+```
+
+![Skills CLI discovering and selecting Cinematic Skills](https://raw.githubusercontent.com/edmondyip/cinematic-skills/6ca860d71fe2692bb5a7fe13a8c0b422fc62bd04/media/install.gif)
+
+[Browse the six skills](https://github.com/edmondyip/cinematic-skills#skill-catalogue) · [Installation Quick Start](https://github.com/edmondyip/cinematic-skills#quick-start)
+
 ## Quick start
 
 - Open `Glasswater-v15.html` directly in a WebGL 2 browser. This is the self-contained V15 visual reference with the horizon correction.
